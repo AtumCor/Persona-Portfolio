@@ -30,6 +30,7 @@ export const site = {
     playerTag: "PLAYER 00", identityLabel: "IDENTITY ///",
     headingTop: "CREATIVE", headingBottom: "PROFILE",
     bio: "Introduce yourself here. Describe your interests, your creative practice, and the types of projects you want to share.",
+    skillsHint: "SELECT YOUR SKILLS",
     specialties: ["ART DIRECTION", "PHOTOGRAPHY", "DESIGN", "DEVELOPMENT"],
     stats: [
       { label: "CREATIVE DIRECTION", value: 85 },

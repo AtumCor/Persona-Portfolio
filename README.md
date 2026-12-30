@@ -19,9 +19,8 @@ To check the production build: `npm run build`.
 
 - Name, intro, skills, portrait paths and contact links: `src/data/site.ts`
 - Projects, categories and descriptions: `src/data/projects.ts`
-- Optional gallery titles and captions: `src/data/galleries.ts`
 - Photos for projects: `src/media/projects/<project-slug>/`
-- Photo collections: `src/media/galleries/<gallery-slug>/`
+- Archive: tag a project `PHOTOGRAPHY` or `GRAPHIC DESIGN` in `src/data/projects.ts` to show it there
 - Portraits: replace the demo SVGs in `public/images/profile/` and update `src/data/site.ts`
 
 Use JPG, PNG, WebP, or AVIF. Media files are discovered by Vite at build time. Each project slug must match its media folder.
