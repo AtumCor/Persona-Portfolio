@@ -30,7 +30,7 @@ jobs:
           restore-keys: photos-
       - run: npm run build
       # GitHub Pages is off in a new copy of this template. The site is still
-      # built and tested, and publishing starts once Pages is turned on.
+      # built, and publishing starts once Pages is turned on.
       - name: Check that GitHub Pages is on
         id: pages
         env:
