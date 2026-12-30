@@ -29,7 +29,7 @@ Use JPG, PNG, WebP, or AVIF. Media files are discovered by Vite at build time, a
 
 The deploy workflow runs for `main`. On GitHub Actions, the build automatically configures the base path for either a user site (`username.github.io`) or a project site (`username.github.io/repository/`). Routes are restored through a generated `404.html` file. Enable Pages with **GitHub Actions** as the source in repository settings.
 
-If using a custom domain, set the `VITE_BASE_PATH` environment variable to `/` in the build environment.
+If using a custom domain, set the `VITE_BASE_PATH` environment variable to `/` and `VITE_SITE_URL` to your address, such as `https://example.com/`, in the build environment.
 
 ## Safety before publishing
 
