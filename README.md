@@ -23,7 +23,7 @@ To check the production build: `npm run build`.
 - Archive: tag a project `PHOTOGRAPHY` or `GRAPHIC DESIGN` in `src/data/projects.ts` to show it there
 - Portraits: replace the demo SVGs in `public/images/profile/` and update `src/data/site.ts`
 
-Use JPG, PNG, WebP, or AVIF. Media files are discovered by Vite at build time. Each project slug must match its media folder.
+Use JPG, PNG, WebP, or AVIF. Media files are discovered by Vite at build time, and project photos are resized so visitors never download the full-size originals. Each project slug must match its media folder.
 
 ## GitHub Pages
 

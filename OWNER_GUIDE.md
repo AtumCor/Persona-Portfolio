@@ -2,10 +2,10 @@
 
 1. Change the text, contact details, and skills in `src/data/site.ts`.
 2. Add or edit example projects in `src/data/projects.ts`. Each project has a `slug`.
-3. Add project photos in `src/media/projects/<slug>/`, such as `01-cover.jpg`, `02-process.jpg`.
+3. Add project photos in `src/media/projects/<slug>/`, such as `01-cover.jpg`, `02-process.jpg`. Use JPG, PNG, WebP or AVIF; save iPhone HEIC photos as JPG first. Full-size photos are fine, because the site makes smaller copies when it publishes.
 4. To show a project in the archive, include `"PHOTOGRAPHY"` or `"GRAPHIC DESIGN"` in its `tags`. Without one of these tags, it only appears in the Work section.
 5. To add more photos later, add them to the same project folder.
 6. Replace placeholder SVG portraits in `public/images/profile/` and update the paths in `src/data/site.ts`.
 7. Run `npm run build` before pushing changes.
 
-No photography or personal contact details are provided in this template. Only upload media you have the right to publish. Remove EXIF GPS metadata and check for names or faces before sharing a public repository.
+No photography or personal contact details are provided in this template. Only upload media you have the right to publish. The resized copies on the site have no EXIF metadata, but the originals in your repository keep theirs, so remove GPS metadata before uploading. Also check for names or faces before sharing a public repository.

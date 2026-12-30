@@ -20,6 +20,12 @@ jobs:
           node-version: 24
           cache: npm
       - run: npm ci
+      - name: Reuse photos resized by earlier deploys
+        uses: actions/cache@v6
+        with:
+          path: node_modules/.cache/imagetools
+          key: photos-${{ hashFiles('src/media/projects/**', 'src/data/media.ts') }}
+          restore-keys: photos-
       - run: npm run build
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v4
