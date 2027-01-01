@@ -16,7 +16,7 @@ export type Project = {
 };
 
 // Example projects only. Replace titles, descriptions and tags; then add photos
-// under src/media/projects/<slug>/ (photos are intentionally not included).
+// under src/media/projects/<slug>/ and delete the sample- pictures there.
 export const projects: Project[] = [
   {
     number: "001", title: ["PROJECT", "ALPHA"], slug: "project-alpha",

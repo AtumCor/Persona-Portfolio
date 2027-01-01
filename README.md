@@ -1,8 +1,10 @@
 # Persona-style creative portfolio template
 
+**[See the live demo →](https://atumcor.github.io/Persona-Portfolio/)**
+
 A reusable Vite + React + TypeScript portfolio with GSAP transitions, a Persona-inspired landing page, a Final Fantasy-inspired about layout, individual project pages, and photography/graphic-design archives.
 
-**This is an anonymized software template.** It contains no original profile portraits, client photographs, personal contact details, or project artwork. All sample copy, projects, and illustrations are placeholders.
+**This is an anonymized software template.** It contains no original profile portraits, client photographs, personal contact details, or project artwork. All sample copy, projects, and illustrations are placeholders, and the sample project pictures are computer-drawn.
 
 ## Quick start
 
@@ -19,7 +21,7 @@ To check the production build: `npm run build`.
 
 - Name, intro, skills, portrait paths and contact links: `src/data/site.ts`
 - Projects, categories and descriptions: `src/data/projects.ts`
-- Photos for projects: `src/media/projects/<project-slug>/`
+- Photos for projects: `src/media/projects/<project-slug>/` (delete the `sample-` pictures when you add yours)
 - Archive: tag a project `PHOTOGRAPHY` or `GRAPHIC DESIGN` in `src/data/projects.ts` to show it there
 - Portraits: replace the demo SVGs in `public/images/profile/` and update `src/data/site.ts`
 
